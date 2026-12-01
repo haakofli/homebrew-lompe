@@ -1,6 +1,6 @@
 cask "lompe" do
-  version "0.6.0"
-  sha256 "060999954f9951c03cd9cd114f111f8cd49918187ae87024544a5e5ccc20ece7"
+  version "1.0.0"
+  sha256 "8c39a29974f83abfd5391fb4e38c5274543eaf575e51f325959cf1f8b91dade1"
 
   url "https://lompe.app/download/#{version}/Lompe_#{version}_aarch64.dmg"
   name "Lompe"
